@@ -1,6 +1,6 @@
 # Old games on current Android phones
 
-Three things stop an old game on a current phone, or cost you its progress.
+Four things stop an old game on a current phone, spoil its controls or cost you its progress.
 
 ## Phones that run only 64-bit apps
 
@@ -18,9 +18,17 @@ Three things stop an old game on a current phone, or cost you its progress.
 - Stop the game first with `am force-stop PACKAGE`. A game that runs writes its own copy back.
 - On a phone with a second user, such as a secure folder, pass `--user 0` to `pm` and `am`.
 
+## A touch lands off its target
+
+- Android keeps a full-screen window below a camera cutout unless the app asks for the cutout area.
+- An old game that draws at the size of the whole display is then squeezed into the smaller window. The touch position is not squeezed, so a touch lands above the finger.
+- Check: `adb shell dumpsys window windows` shows the frame of the game window. It is shorter than the display.
+- Fix: set the cutout mode of the game window to `shortEdges`. [clumsy-ninja-patch](https://github.com/MattFor/clumsy-ninja-patch) does it with one small class in an added `classes2.dex`.
+
 ## A new signature costs the data
 
 - A patched package has a different signature. Android installs it only after you remove the original, and that deletes the data of the game.
 - Copy the save out first, where a route exists.
 - Keep the keystore. A later patched copy must have the same signature to install over the first one.
 - `adb backup` can copy the files of a build that is debuggable and allows backup. The copy from the store usually allows neither.
+- `adb backup` skips an app that was force-stopped. Start the game and leave it with the Home key first.

@@ -9,12 +9,12 @@ Old mobile games made playable again on Linux and current Android phones: an ind
 
 ## Features
 
-| Game                                              | Repository                                                                      | What it gives                                                                                 |
-|---------------------------------------------------|---------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|
-| Samurai vs Zombies Defense 1 and 2                | [samurai-vs-zombies-tools](https://github.com/MattFor/samurai-vs-zombies-tools) | A launcher for the community Windows builds under Wine, save sync with a phone, and Glu coins |
-| Adventure Time: Card Wars                         | [card-wars-tools](https://github.com/MattFor/card-wars-tools)                   | A launcher for the native Linux build of the community port, and a build recipe for Android   |
-| Clumsy Ninja                                      | [clumsy-ninja-patch](https://github.com/MattFor/clumsy-ninja-patch)             | A patch for your own Android copy: 60 or 120 frames per second, and a save backup             |
-| Contract Killer, Contract Killer: Zombies 1 and 2 | [contract-killer-tools](https://github.com/MattFor/contract-killer-tools)       | A launcher for the community PC ports under Wine, offline in a jail                           |
+| Game                                              | Repository                                                                      | What it gives                                                                                  |
+|---------------------------------------------------|---------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|
+| Samurai vs Zombies Defense 1 and 2                | [samurai-vs-zombies-tools](https://github.com/MattFor/samurai-vs-zombies-tools) | A launcher for the community Windows builds under Wine, save sync with a phone, and Glu coins  |
+| Adventure Time: Card Wars                         | [card-wars-tools](https://github.com/MattFor/card-wars-tools)                   | A launcher for the native Linux build of the community port, and a build recipe for Android    |
+| Clumsy Ninja                                      | [clumsy-ninja-patch](https://github.com/MattFor/clumsy-ninja-patch)             | A patch for your own Android copy: a touch fix, 60 or 120 frames per second, and a save backup |
+| Contract Killer, Contract Killer: Zombies 1 and 2 | [contract-killer-tools](https://github.com/MattFor/contract-killer-tools)       | A launcher for the community PC ports under Wine, offline in a jail                            |
 
 No repository holds game files. Each guide links to the community build to download.
 
