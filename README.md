@@ -9,19 +9,23 @@ Old mobile games made playable again on Linux and current Android phones: an ind
 
 ## Features
 
-| Game                                              | Repository                                                                      | What it gives                                                                                  |
-|---------------------------------------------------|---------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|
-| Samurai vs Zombies Defense 1 and 2                | [samurai-vs-zombies-tools](https://github.com/MattFor/samurai-vs-zombies-tools) | A launcher for the community Windows builds under Wine, save sync with a phone, and Glu coins  |
-| Adventure Time: Card Wars                         | [card-wars-tools](https://github.com/MattFor/card-wars-tools)                   | A launcher for the native Linux build of the community port, and a build recipe for Android    |
-| Clumsy Ninja                                      | [clumsy-ninja-patch](https://github.com/MattFor/clumsy-ninja-patch)             | A patch for your own Android copy: a touch fix, 60 or 120 frames per second, and a save backup |
-| Contract Killer, Contract Killer: Zombies 1 and 2 | [contract-killer-tools](https://github.com/MattFor/contract-killer-tools)       | A launcher for the community PC ports under Wine, offline in a jail                            |
+| Game                               | Repository                                                                                              | What it gives                                             |
+|------------------------------------|---------------------------------------------------------------------------------------------------------|-----------------------------------------------------------|
+| Samurai vs Zombies Defense 1 and 2 | [samurai-vs-zombies-tools](https://github.com/MattFor/samurai-vs-zombies-tools)                         | Wine launcher, save sync, Glu coins, free store           |
+| Adventure Time: Card Wars          | [card-wars-tools](https://github.com/MattFor/card-wars-tools)                                           | Linux launcher and Android build recipe                   |
+| Clumsy Ninja                       | [clumsy-ninja-patch](https://github.com/MattFor/clumsy-ninja-patch)                                     | Touch fix, 60 or 120 fps, free store, save backup         |
+| Contract Killer 1, Zombies 1 and 2 | [contract-killer-tools](https://github.com/MattFor/contract-killer-tools)                               | Wine launchers, offline in firejail                       |
+| Frontline Commando: D-Day          | [frontline-commando-d-day-patch](https://github.com/MattFor/frontline-commando-d-day-patch)             | High-DPI aim sensitivity patch for Android                |
+| Juggernaut: Revenge of Sovering    | [juggernaut-revenge-of-sovering-tools](https://github.com/MattFor/juggernaut-revenge-of-sovering-tools) | Android 17 Armbat fix and verified installer              |
+| Grabatron                          | [grabatron-tools](https://github.com/MattFor/grabatron-tools)                                           | Verified Android installer and Linux launcher             |
+| Run Sackboy! Run!                  | [run-sackboy-run-tools](https://github.com/MattFor/run-sackboy-run-tools)                               | Linux ARM64 build script and OBB installer                |
+| Tiny Troopers 1 and 2              | [tiny-troopers-tools](https://github.com/MattFor/tiny-troopers-tools)                                   | Android installer (native ARM64 and Armbat)               |
+| Carmageddon                        | [carmageddon-tools](https://github.com/MattFor/carmageddon-tools)                                       | Data packager and Android installer (Dethrace and mobile) |
 
 No repository holds game files. Each guide links to the community build to download.
 
-Two pages here hold what the games share:
-
-- [docs/wine.md](docs/wine.md): how the launchers run a Windows build under Wine.
-- [docs/android.md](docs/android.md): what stops an old game on a current Android phone, and what to do.
+- [docs/wine.md](docs/wine.md): running Windows builds under Wine.
+- [docs/android.md](docs/android.md): what stops old games on current Android phones.
 
 ## Install
 
@@ -33,7 +37,7 @@ cd samurai-vs-zombies-tools
 ./install
 ```
 
-`./install` links the commands into `~/.local/bin`. `./install --remove` takes them out again.
+`./install` links commands into `~/.local/bin`. `./install --remove` removes them.
 
 ## License
 
