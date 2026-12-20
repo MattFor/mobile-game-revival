@@ -5,7 +5,7 @@
 
 Old mobile games made playable again on Linux and current Android phones: an index of the tools for each game.
 
-![Four windows: a level of Samurai vs Zombies Defense, of its Rebalanced and Extra mods, and of Samurai vs Zombies Defense 2](docs/images/mobile-game-revival.png)
+![One shot of each game: a katana slash in Samurai vs Zombies Defense 2, a street fight in Contract Killer: Zombies 2, the first landscape cards in Card Wars, and Clumsy Ninja on an Android phone](docs/images/mobile-game-revival.png)
 
 ## Features
 
